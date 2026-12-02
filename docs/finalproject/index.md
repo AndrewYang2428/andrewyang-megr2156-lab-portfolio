@@ -67,9 +67,7 @@ One thing that I thought would be a good idea to design was a rotating pencil/pe
 <img width="1527" height="1525" alt="TackleBox" src="https://github.com/user-attachments/assets/745c4c39-ece3-47fb-891c-08cc4509d31c" />
 </p>
 
-I wanted to design something to organize my swim baits when I go fishing. At times they can get unorganized and they get all tangled up on each other, so I wanted to design a small tackle box that organizes the three main swim jigs that I mostly use to make it easier to access when I go out fishing. 
-
-
+I wanted to design something to organize my swim baits when I go fishing. At times they can get unorganized and they get all tangled up on each other, so I wanted to design a small tackle box that organizes the three main swim jigs that I mostly use to make it easier to access when I go out fishing. With this design, it is small enough to fit in my fishing bag but also large enough to hold the lures that I wanted it to hold. A tackle box would help me with this problem by being more organized and it would be helpful for both me and my dad when we go out fishing. 
 
 ## Problem Selection:
 
@@ -77,13 +75,15 @@ Select one problem that can be addressed using manufacturing processes used in c
 
 Explain how and why you want to solve this problem.
 
-A problem that came to my attention was that when I go fishing, I am always stuck having to organize the swim baits and lures apart from each other. Since me and my dad both share fishing gear, it does get hard keeping our stuff separated. I decided to design and build my own tackle box that holds the three main fishing lures and swim baits that I use. This will help keep my stuff separated and organized, which will allow for easy access when I do go out fishing. 
+A problem that came to my attention was that when I go fishing, I am always stuck having to organize the swim baits and lures apart from each other. Since me and my dad both share fishing gear, it does get hard keeping our stuff separated. I decided to design and build my own tackle box that holds the three main fishing lures and swim baits that I use. This will help keep my stuff separated and organized, which will allow for easy access when I do go out fishing. To solve this problem, I narrowed it down to the top three fishing lures that I mostly use. I plan to design my tackle box based on the lures that I have so that when I go fishing, I will have easy access to the main lures that I use and so I don't have to dig through my fishing bag to find my lures. This has been a problem that I been wanting to solve for a long time and with this design, I will be able to enjoy my time doing something that I love to do without any distractions messing with other things. 
 
 ## Concept Development:
 
 Generate a sketch or rough model of your overall design.
+### Rough Sketch of Tackle Box:
 
 Create a 3D model of your prototype based on feedback from peers.
+### CAD Model of the Tackle Box:
 
 Ensure your design is feasible for manufacturing (consider clearances, tolerances, and material properties).
 
