@@ -11,12 +11,14 @@ Choose a problem that can be addressed with 3D printing/laser cutting and develo
 ## Research:
 
 ### Spiral Design Process:
+
 Research the Spiral Design Process and describe the attributes of each category (e.g., planning, risk analysis, engineering, evaluation).
 Explain how this process can guide your own project iteration and improvement.
 
 The Spiral Design Process provides a structured way to approach engineering problems and continuously improve a design. It teaches me that the first design is not necessarily the best design and that testing, evaluating, and making adjustments are important parts of engineering. I can use this process in my own projects to make better design decisions, identify potential failures earlier, and develop solutions that meet the required specifications. It also helps me understand that engineering is an ongoing process of learning and improvement rather than simply finding one solution and considering the project finished.
 
 ### FDM anisotropic:
+
 Investigate how the Fused Deposition Modeling (FDM) process inherently produces anisotropic parts. Document how this anisotropy may influence the performance and design of your prototype. Additionally, explore strategies to either leverage this behavior to your advantage or mitigate its limitations through design decisions, material selection, or process parameters.
 
 FDM Anisotropy is an important factor to consider when designing and manufacturing engineering prototypes. Printed parts are built layer by layer, their strength, stiffness, and durability can vary depending on print orientation and layer adhesion. This can create weaknesses if the part is not designed around its expected loading conditions.
@@ -24,6 +26,7 @@ FDM Anisotropy is an important factor to consider when designing and manufacturi
 I can use this knowledge to improve my own prototype by selecting appropriate materials, adjusting print orientation, increasing wall thickness, and optimizing printing parameters. Rather than treating anisotropy only as a limitation, I can use it to my advantage by aligning filament roads with the primary loading directions. By considering these factors before manufacturing, I can produce a stronger, more reliable prototype that better meets its engineering requirements.
 
 ### SLA Shrinkage:
+
 Research shrinkage behavior and dimensional accuracy in SLA resin prints, and document how this may affect your prototype’s design and assembly. Include key findings in your portfolio (e.g., typical shrinkage percentages, strategies for compensation, material differences).
 
 SLA printing provides excellent surface quality and dimensional detail, but resin shrinkage can affect the accuracy and assembly of printed components. The amount of shrinkage depends on the resin material, curing conditions, and printing parameters. Understanding these factors allows me to make better decisions when designing and manufacturing my prototype.
@@ -31,6 +34,7 @@ SLA printing provides excellent surface quality and dimensional detail, but resi
 I can apply this knowledge by compensating for measured shrinkage in my CAD models, selecting appropriate resin materials, and accounting for tolerances when designing mating components. By testing and measuring printed parts before final assembly, I can reduce dimensional errors and improve the overall fit, alignment, and reliability of my engineering prototype.
 
 ### Laser Cut kerf:
+
 Investigate methods for compensating for laser cutting kerf and document how these strategies influence your prototype’s design, tolerances, and assembly. Consider how kerf impacts fit, joint performance, and overall dimensional accuracy, and how design choices can account for these effects.
 
 Laser cutting kerf is an important manufacturing consideration because even a small amount of material removal can affect the dimensions, fit, and performance of assembled components. Without proper compensation, parts may become too small, holes may become too large, and joints may not fit as intended.
@@ -40,8 +44,6 @@ I can use this information to improve my prototype by measuring the actual kerf,
 ## Problem Definition:
 
 Identify and describe in detail several problems (3 minimum) you find interesting or worth solving.
-
-Use clear headers and full sentences in your documentation.
 
 ### Problem #1: Grooming Holder
 
@@ -60,7 +62,6 @@ Something that I wanted to design was a stand for my colognes and my necklaces t
 
 One thing that I thought would be a good idea to design was a rotating pencil/pen holder for my brother since he likes to draw. He has a pencil box that he uses to store all of his color pencils and pens, instead of using that, he could use this holder to organize his pens and pencils and make it easier for him to draw without having to dig through his pencil box. If I were to design and build this, I would use the FDM and the SLA printers to make the parts for this design. 
 
-
 ### Problem #3:
 
 <p align = 'center'>
@@ -71,19 +72,11 @@ I wanted to design something to organize my swim baits when I go fishing. At tim
 
 ## Problem Selection:
 
-Select one problem that can be addressed using manufacturing processes used in class.
-
-Explain how and why you want to solve this problem.
+Select one problem that can be addressed using manufacturing processes used in class. Explain how and why you want to solve this problem.
 
 A problem that came to my attention was that when I go fishing, I am always stuck having to organize the swim baits and lures apart from each other. Since me and my dad both share fishing gear, it does get hard keeping our stuff separated. I decided to design and build my own tackle box that holds the three main fishing lures and swim baits that I use. This will help keep my stuff separated and organized, which will allow for easy access when I do go out fishing. To solve this problem, I narrowed it down to the top three fishing lures that I mostly use. I plan to design my tackle box based on the lures that I have so that when I go fishing, I will have easy access to the main lures that I use and so I don't have to dig through my fishing bag to find my lures. This has been a problem that I been wanting to solve for a long time and with this design, I will be able to enjoy my time doing something that I love to do without any distractions messing with other things. 
 
 ## Concept Development:
-
-Generate a sketch or rough model of your overall design.
-
-### Rough Sketch of Tackle Box:
-
-Create a 3D model of your prototype based on feedback from peers.
 ### CAD Model of the Tackle Box:
 ### [Tackle Box](tacklebox.prt.1):
 
@@ -112,13 +105,19 @@ Ensure your design is feasible for manufacturing (consider clearances, tolerance
 
 Print or cut test pieces of challenging features (e.g., snap fits, press fits, or interlocking joints) to verify tolerances.
 
+### Prototype #1:
+
 <img width="3024" height="4032" alt="IMG_8604" src="https://github.com/user-attachments/assets/29b18152-6961-4dbc-9f0f-4f631155f3e1" />
 <img width="3024" height="4032" alt="IMG_8599" src="https://github.com/user-attachments/assets/6b32a067-7f08-4969-a8f6-a682c54246c0" />
 <img width="3024" height="4032" alt="IMG_8601" src="https://github.com/user-attachments/assets/ef82494e-c880-4f6a-9d35-185c6cea879d" />
 
+### Prototype #2:
+
 <img width="3024" height="4032" alt="IMG_8606" src="https://github.com/user-attachments/assets/860d201d-44b6-4f0f-8a39-34c327426ec2" />
 <img width="3024" height="4032" alt="IMG_8599" src="https://github.com/user-attachments/assets/fb1c5920-25b6-4f9c-99f8-1f4be5f69cf2" />
 <img width="3024" height="4032" alt="IMG_8602" src="https://github.com/user-attachments/assets/56f37d75-0d4f-4c9a-b7f0-0c9d6a7a58fc" />
+
+### Final Design:
 
 <img width="3024" height="4032" alt="IMG_8607" src="https://github.com/user-attachments/assets/046f4f0e-d7a6-4d11-b891-37c1d486934e" />
 
