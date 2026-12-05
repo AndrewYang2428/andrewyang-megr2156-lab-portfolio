@@ -112,6 +112,16 @@ Ensure your design is feasible for manufacturing (consider clearances, tolerance
 
 Print or cut test pieces of challenging features (e.g., snap fits, press fits, or interlocking joints) to verify tolerances.
 
+<img width="3024" height="4032" alt="IMG_8604" src="https://github.com/user-attachments/assets/29b18152-6961-4dbc-9f0f-4f631155f3e1" />
+<img width="3024" height="4032" alt="IMG_8599" src="https://github.com/user-attachments/assets/6b32a067-7f08-4969-a8f6-a682c54246c0" />
+<img width="3024" height="4032" alt="IMG_8601" src="https://github.com/user-attachments/assets/ef82494e-c880-4f6a-9d35-185c6cea879d" />
+
+<img width="3024" height="4032" alt="IMG_8606" src="https://github.com/user-attachments/assets/860d201d-44b6-4f0f-8a39-34c327426ec2" />
+<img width="3024" height="4032" alt="IMG_8599" src="https://github.com/user-attachments/assets/fb1c5920-25b6-4f9c-99f8-1f4be5f69cf2" />
+<img width="3024" height="4032" alt="IMG_8602" src="https://github.com/user-attachments/assets/56f37d75-0d4f-4c9a-b7f0-0c9d6a7a58fc" />
+
+<img width="3024" height="4032" alt="IMG_8607" src="https://github.com/user-attachments/assets/046f4f0e-d7a6-4d11-b891-37c1d486934e" />
+
 ## Video Presentation:
 
 Create a 30-second video explaining the selected problem in detail.
