@@ -80,10 +80,31 @@ A problem that came to my attention was that when I go fishing, I am always stuc
 ## Concept Development:
 
 Generate a sketch or rough model of your overall design.
+
 ### Rough Sketch of Tackle Box:
 
 Create a 3D model of your prototype based on feedback from peers.
 ### CAD Model of the Tackle Box:
+### [Tackle Box](tacklebox.prt.1):
+
+<img width="802" height="627" alt="TackleBox" src="https://github.com/user-attachments/assets/83505ca5-1cbd-445e-8874-bf1d7c7e5acd" />
+<img width="896" height="667" alt="TackleSketch" src="https://github.com/user-attachments/assets/88b624cf-dc4c-4748-a38a-065e53738d6c" />
+<img width="882" height="637" alt="TackleExtrusion" src="https://github.com/user-attachments/assets/15744582-12e6-4023-b4cf-b76a8161fd44" />
+<img width="765" height="667" alt="TackleShell" src="https://github.com/user-attachments/assets/208b16d4-f83c-4b44-97d5-39145e3c4be3" />
+<img width="1022" height="656" alt="TackleSection" src="https://github.com/user-attachments/assets/687dd380-139a-4f70-a2a0-a06ea478fd87" />
+<img width="1181" height="590" alt="TackleSlotSketch" src="https://github.com/user-attachments/assets/ffeb90b9-b202-47fe-b461-5a9578651e3c" />
+<img width="1017" height="557" alt="TackleSlotExtrusion" src="https://github.com/user-attachments/assets/a0a9b63f-cf1c-4bf5-af0d-541a30320f4e" />
+<img width="1260" height="625" alt="TackleCutoutSketch" src="https://github.com/user-attachments/assets/3a865ebb-214f-42c1-ac73-a7442c7eb322" />
+<img width="971" height="505" alt="TackleCutoutExtrusion" src="https://github.com/user-attachments/assets/179ad072-1bcc-4392-a90d-b3e880e9ab9a" />
+
+### [Tackle Box Lid](tacklebox_lid.prt.1):
+
+<img width="880" height="602" alt="TackleBoxLid" src="https://github.com/user-attachments/assets/7dd92fda-71be-4025-9823-57d1b6ad5c80" />
+<img width="875" height="642" alt="LidSketch" src="https://github.com/user-attachments/assets/ffb08eeb-d0e6-4b43-b970-8c5532924855" />
+<img width="786" height="635" alt="LidExtrusion" src="https://github.com/user-attachments/assets/979e7bfa-4f24-4a20-9a88-8a35cc69970e" />
+<img width="902" height="661" alt="LidHandleSketch" src="https://github.com/user-attachments/assets/7ac6b6d1-85a0-4159-8a55-8707fc4e2498" />
+<img width="922" height="522" alt="LidHandleExtrusion" src="https://github.com/user-attachments/assets/a6da0389-acf2-460c-841b-bacecef6ee12" />
+<img width="932" height="651" alt="TackleBox_Assembly" src="https://github.com/user-attachments/assets/c26c9941-60b4-48af-8a54-07c0748033ab" />
 
 Ensure your design is feasible for manufacturing (consider clearances, tolerances, and material properties).
 
