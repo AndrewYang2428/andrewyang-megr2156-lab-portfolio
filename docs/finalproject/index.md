@@ -121,15 +121,9 @@ Print or cut test pieces of challenging features (e.g., snap fits, press fits, o
 
 <img width="3024" height="4032" alt="IMG_8607" src="https://github.com/user-attachments/assets/046f4f0e-d7a6-4d11-b891-37c1d486934e" />
 
-## Video Presentation:
-
-Create a 30-second video explaining the selected problem in detail.
+## [Video Presentation](Final Project.mp4):
 
 https://github.com/user-attachments/assets/27dad808-7271-4f82-a1cf-d1ac16723aa2
-
-## Documentation:
-
-Record your full process in your portfolio, including notes, research, images, and early models.
 
 ## Presentation:
 
