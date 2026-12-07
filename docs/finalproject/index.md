@@ -1,4 +1,4 @@
-# A11 – Project Part 1: Define the Problem and Rough Prototype
+# A11 – Final Project
 
 ## Goal: 
 
