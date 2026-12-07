@@ -127,7 +127,4 @@ https://github.com/user-attachments/assets/27dad808-7271-4f82-a1cf-d1ac16723aa2
 
 ## Presentation:
 
-Present your problem and proposed solution to the class next week for feedback.
-
-
-
+<img width="977" height="547" alt="Presentation" src="https://github.com/user-attachments/assets/b049f2ac-90ed-4ce3-8055-817253d3cb13" />
